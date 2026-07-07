@@ -1,0 +1,4 @@
+{
+  "/api/localidades/route": "app/api/localidades/route.js",
+  "/localidades/page": "app/localidades/page.js"
+}

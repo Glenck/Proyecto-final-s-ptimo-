@@ -1,0 +1,11 @@
+var R=require("../../../chunks/[turbopack]_runtime.js")("server/app/api/localidades/route.js")
+R.c("server/chunks/app_api_localidades_route_1l-x70g.js")
+R.c("server/chunks/node_modules_next_0gxlg6j._.js")
+R.c("server/chunks/node_modules_mysql2_0_kmdj5._.js")
+R.c("server/chunks/node_modules_iconv-lite_1hhx52c._.js")
+R.c("server/chunks/node_modules_aws-ssl-profiles_lib_0-3pab2._.js")
+R.c("server/chunks/node_modules_0xyitqs._.js")
+R.c("server/chunks/[root-of-the-server]__1-udiv9._.js")
+R.c("server/chunks/_next-internal_server_app_api_localidades_route_actions_0e5w8oj.js")
+R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/app/api/localidades/route.js [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/app/api/localidades/route.js [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports

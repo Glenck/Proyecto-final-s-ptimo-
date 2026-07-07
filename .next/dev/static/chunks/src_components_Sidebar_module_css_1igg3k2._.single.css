@@ -1,0 +1,104 @@
+/* [project]/src/components/Sidebar.module.css [app-client] (css) */
+.Sidebar-module__WZVnLW__sidebar {
+  background: var(--primary-dark);
+  color: #fff;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 28px;
+  width: 240px;
+  padding: 28px 20px;
+  display: flex;
+}
+
+.Sidebar-module__WZVnLW__brand {
+  border-bottom: 1px solid #ffffff24;
+  flex-direction: column;
+  gap: 4px;
+  padding-bottom: 20px;
+  display: flex;
+}
+
+.Sidebar-module__WZVnLW__brandTitle {
+  font-family: var(--font-display), serif;
+  letter-spacing: .2px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.Sidebar-module__WZVnLW__brandSubtitle {
+  color: #fff9;
+  font-size: 12px;
+}
+
+.Sidebar-module__WZVnLW__nav {
+  flex-direction: column;
+  gap: 2px;
+  display: flex;
+}
+
+.Sidebar-module__WZVnLW__navGroupLabel {
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: #fff6;
+  margin-top: -6px;
+  padding: 0 10px;
+  font-size: 11px;
+}
+
+.Sidebar-module__WZVnLW__navItem {
+  color: #ffffffc7;
+  border-left: 3px solid #0000;
+  border-radius: 6px;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 10px;
+  font-size: 14px;
+  display: flex;
+}
+
+.Sidebar-module__WZVnLW__navItem:hover {
+  color: #fff;
+  background: #ffffff0f;
+}
+
+.Sidebar-module__WZVnLW__navItemActive {
+  color: #fff;
+  border-left: 3px solid var(--accent);
+  background: #ffffff1a;
+}
+
+.Sidebar-module__WZVnLW__badge {
+  border: 1px solid var(--accent);
+  width: 26px;
+  height: 26px;
+  color: var(--accent);
+  font-family: var(--font-mono), monospace;
+  border-radius: 50%;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 500;
+  display: flex;
+}
+
+@media (max-width: 860px) {
+  .Sidebar-module__WZVnLW__sidebar {
+    flex-flow: wrap;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    padding: 16px 20px;
+  }
+
+  .Sidebar-module__WZVnLW__brand {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .Sidebar-module__WZVnLW__nav {
+    flex-flow: wrap;
+  }
+}
+
+/*# sourceMappingURL=src_components_Sidebar_module_css_1igg3k2._.single.css.map*/

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/globals.css"],"sourcesContent":[":root {\n  --bg: #f3f1ec;\n  --surface: #ffffff;\n  --ink: #1c2a33;\n  --ink-muted: #5b6b72;\n  --primary: #274c77;\n  --primary-dark: #1b3653;\n  --accent: #b8862b;\n  --accent-soft: #f1e3c8;\n  --line: #ddd7cb;\n  --danger: #9c3b3b;\n  --danger-soft: #f3e0e0;\n  --success: #3f6c51;\n\n  --font-display: 'Fraunces', serif;\n  --font-body: 'Inter', sans-serif;\n  --font-mono: 'IBM Plex Mono', monospace;\n}\n\n* {\n  box-sizing: border-box;\n  padding: 0;\n  margin: 0;\n}\n\nhtml,\nbody {\n  height: 100%;\n}\n\nbody {\n  font-family: var(--font-body), sans-serif;\n  background: var(--bg);\n  color: var(--ink);\n  -webkit-font-smoothing: antialiased;\n}\n\na {\n  color: inherit;\n  text-decoration: none;\n}\n\nbutton {\n  font-family: inherit;\n}\n\n.app-shell {\n  display: flex;\n  min-height: 100vh;\n}\n\n.app-content {\n  flex: 1;\n  min-width: 0;\n  padding: 40px 48px;\n}\n\n@media (max-width: 860px) {\n  .app-shell {\n    flex-direction: column;\n  }\n  .app-content {\n    padding: 24px 20px;\n  }\n}\n"],"names":[],"mappings":"AAAA;;;;;;;;;;;;;;;;;;AAmBA;;;;;;AAMA;;;;AAKA;;;;;;;AAOA;;;;;AAKA;;;;AAIA;;;;;AAKA;;;;;;AAMA;EACE;;;;EAGA"}}]
+}
